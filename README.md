@@ -8,13 +8,6 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Swift-F05138?logo=swift&amp;logoColor=white" alt="Swift">
-  <img src="https://img.shields.io/badge/SwiftUI-007AFF?logo=swift&amp;logoColor=white" alt="SwiftUI">
-  <img src="https://img.shields.io/badge/iOS_%26_iPadOS-26.5%2B-343434" alt="iOS and iPadOS 26.5 or later">
-  <img src="https://img.shields.io/badge/AI-On_device-6750A4" alt="On-device AI">
-</p>
-
-<p align="center">
   <a href="#overview">Overview</a> ·
   <a href="#technical-highlights">Technical highlights</a> ·
   <a href="#financial-modelling">Financial modelling</a> ·
