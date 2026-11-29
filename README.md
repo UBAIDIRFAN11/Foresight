@@ -99,11 +99,11 @@ A single projection assumes unchanged monthly amounts. Foresight's custom simula
 For each path and month, income and expenses are sampled independently. For an expected amount $a$ and a whole-number variability percentage $p$, the engine draws:
 
 $$
-U,V\overset{\mathrm{iid}}{\sim}\operatorname{Uniform}\{-10\,000,\ldots,10\,000\}
+U,V\overset{\mathrm{iid}}{\sim}\mathrm{Uniform}\lbrace -10{,}000,\ldots,10{,}000 \rbrace
 $$
 
 $$
-X=\left\lfloor\frac{a\left(2\,000\,000+p(U+V)\right)}{2\,000\,000}+\frac{1}{2}\right\rfloor
+X=\left\lfloor\frac{a\left(2{,}000{,}000+p(U+V)\right)}{2{,}000{,}000}+\frac{1}{2}\right\rfloor
 $$
 
 Adding two independent uniform integers constructs a **discrete triangular distribution**: central variations are more common than extremes. This gives an explainable, bounded model around the user's assumptions. At 0% variability, the sampled amount equals the entered amount; at 100%, it ranges from zero to twice that amount, rounded to minor units.
@@ -128,7 +128,7 @@ This paired design isolates the purchase's effect instead of adding unrelated sa
 The conditional goal-achievement probability estimate is the fraction of paths meeting the target **at the deadline**:
 
 $$
-\widehat{p}_{\mathrm{success}}=\frac{1}{N}\sum_{j=1}^{N}\mathbf{1}\!\left[B_{j,n}\geq T\right], \qquad N=5\,000
+\widehat{p}_{\mathrm{success}}=\frac{1}{N}\sum_{j=1}^{N}\mathbf{1}\left[B_{j,n}\geq T\right], \qquad N=5{,}000
 $$
 
 Monthly balances are summarised using **nearest-rank P10, P50 and P90 percentiles**. These retain actual minor-unit values; P50 is the lower middle observation for 5,000 paths. The interactive chart displays medians and a pointwise P10–P90 band, with exact-value inspection and paired purchase results. That band describes balances at each month, not a guarantee that an entire trajectory remains inside it. Differences in displayed success rates are expressed in percentage points.
