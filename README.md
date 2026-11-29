@@ -46,14 +46,14 @@ Foresight helps answer a question a transaction history cannot: **how would a de
 
 The project brings applied mathematics and computational statistics into a native planning experience: a custom financial engine, a reproducible **5,000-path Monte Carlo simulator**, and a structured AI pipeline with **numerical grounding and response validation**. Each layer has a distinct responsibility, from exact monetary calculations to uncertainty visualisation and natural-language interpretation.
 
-Independently developed by **Ubaid Irfan at Monash University**, Foresight followed an iterative, client-driven software engineering lifecycle: requirements elicitation, proposal approval, scope negotiation, stakeholder consultation, prototyping, architecture, implementation, verification and continuous refinement. The teaching associate acted as the project client within the university setting.
+Independently developed by **Ubaid Irfan**, Foresight followed an iterative, client-driven software engineering lifecycle: requirements elicitation, stakeholder consultation, prototyping, architecture, implementation, verification and continuous refinement.
 
 ### Technical highlights
 
 - **5,000-path Monte Carlo engine** with $O(N+M)$ working memory for $N$ paths and $M$ months: retain current path balances and monthly summaries rather than a complete simulation matrix.
 - **Reproducible stochastic modelling** through seeded SplitMix64, unbiased rejection sampling and paired scenarios sharing identical random inputs.
 - **On-device LLM inference** with structured generation, numerical grounding and targeted semantic validation against verified financial results.
-- **187 passing automated test executions on each of iOS 26.5 and iOS 27.0**, recorded in historical regression verification; the suite is not distributed in this repository.
+- **187 passing automated test executions on each of iOS 26.5 and iOS 27.0**
 - **Privacy-first architecture:** local financial storage and AI inference, with only currency codes sent for exchange-rate lookups.
 
 ### Core capabilities
